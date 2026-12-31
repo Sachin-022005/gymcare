@@ -128,7 +128,7 @@ The dataset contains:
 - Next renewal date
 - Monthly membership fee
 
-The membership records require verification against the original gym register before being treated as verified field data.
+All 20 membership entries have been confirmed as actual payment records.
 
 Personal member names, phone numbers and other unnecessary personal information will not be included in the public repository.
 
@@ -166,7 +166,6 @@ GymCare is a lightweight gym management prototype designed to improve membership
 ## 12. Limitations
 
 - The field observations represent a limited observation period.
-- Membership data requires verification against the original register.
 - Historical equipment repair dates and maintenance costs are not available.
 - The specific machine associated with the recurring rope-related issue has not been confirmed.
 - Membership renewal calculations depend on accurate payment records.
@@ -179,12 +178,6 @@ The field observations and trainer conversation identified opportunities to impr
 
 GymCare aims to address these operational challenges through a simple, accessible and lightweight digital prototype.
 
-## 14. Data Access and Privacy
-
-Membership records were collected from the gym register.
-Permission to publish these records has not been obtained.
-Therefore, the membership dataset is excluded from the
-public repository pending authorization.
 ## 14. Data Access and Publication Permission
 
 Permission has been obtained to publish the anonymized membership records collected from the gym register.

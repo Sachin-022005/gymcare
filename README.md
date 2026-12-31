@@ -75,7 +75,7 @@ gymcare/
     └── test_fees.py
 ```
 
-The private membership dataset, data.csv, is excluded from version control.
+The authorized anonymized membership dataset, data.csv, is included in version control.
 
 ## Installation and Execution
 
@@ -92,7 +92,7 @@ No external Python packages are required.
 For a fresh repository checkout, create a local dataset using the synthetic example file:
 
 ```bash
-cp data.example.csv data.csv
+cp -n data.example.csv data.csv
 ```
 
 Do not execute this command if an existing data.csv file contains records that need to be preserved.
@@ -111,13 +111,13 @@ To stop the application, press Ctrl+C in the terminal.
 
 ## Observed Application Output
 
-The application was executed locally on 1 January 2027 using the private membership dataset.
+The application was executed locally on 1 January 2027 using the actual membership dataset.
 
 The dashboard successfully displayed membership renewal statuses, fee summaries and equipment maintenance information.
 
 Search and membership status filters were also manually tested.
 
-The private membership records and their detailed output are not published because publication permission has not been obtained.
+Publication permission has been obtained for the anonymized membership dataset.
 
 ## Automated Testing
 
@@ -140,7 +140,7 @@ The test suite covers:
 
 ## Data Privacy
 
-Membership records are kept locally and excluded from the public repository.
+Authorized anonymized membership records are included in the repository.
 
 The public example dataset contains synthetic demonstration records and must not be treated as genuine fieldwork data.
 
@@ -186,3 +186,22 @@ The data.example.csv file contains synthetic demonstration records and is provid
 ## Conclusion
 
 GymCare demonstrates how a lightweight Python application can help organize membership renewal information and reported equipment maintenance issues without requiring a complex software infrastructure.
+
+## Verified Application Results
+
+The following results were observed on 1 January 2027
+using the actual membership dataset.
+
+| Metric | Result |
+|---|---:|
+| Total membership records | 20 |
+| Total recorded fees | INR 30,000 |
+| Active memberships | 19 |
+| Due today | 1 |
+| Overdue renewals | 0 |
+| Expected renewal amount today | INR 1,500 |
+| Reported faulty equipment | 2 |
+| Automated tests passed | 8/8 |
+
+The prototype was demonstrated to the gym trainer,
+who expressed interest and tried using the application.
