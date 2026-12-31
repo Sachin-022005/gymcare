@@ -205,3 +205,11 @@ using the actual membership dataset.
 
 The prototype was demonstrated to the gym trainer,
 who expressed interest and tried using the application.
+
+## Project Demonstration
+
+The demonstration video covers the GymCare dashboard,
+membership renewal tracking, equipment maintenance,
+project structure, and automated testing.
+
+[Watch GymCare Demonstration](https://drive.google.com/file/d/1L0u3vHu_bLaccyl4xYEIHDuKVzg9Mfxc/view?usp=drive_link)
