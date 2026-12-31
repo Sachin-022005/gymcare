@@ -185,3 +185,20 @@ Membership records were collected from the gym register.
 Permission to publish these records has not been obtained.
 Therefore, the membership dataset is excluded from the
 public repository pending authorization.
+## 14. Data Access and Publication Permission
+
+Permission has been obtained to publish the anonymized membership records collected from the gym register.
+
+All 20 membership entries have been confirmed as actual payment records.
+
+Personal member names and contact details are excluded from the dataset. Anonymous member IDs are used instead.
+
+Permission has also been obtained to publish the gym photographs and identify the trainer as the target beneficiary.
+
+## 15. Prototype Demonstration and User Feedback
+
+The GymCare prototype was demonstrated to Farhan Khan, the gym trainer at R.A. FITNESS.
+
+The trainer responded positively to the application, expressed interest in its functionality and tried using the prototype.
+
+This provided initial qualitative feedback from the intended user. Long-term adoption and operational improvements have not yet been measured.

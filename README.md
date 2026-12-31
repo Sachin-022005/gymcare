@@ -173,7 +173,15 @@ The application demonstration video will be linked here before final submission.
 
 AI assistance was used for technical guidance, application development, debugging, testing and documentation drafting.
 
-Field observations and interview information were supplied by the fieldworker.
+Field observations and interview information were supplied by the fieldworker. 
+
+## Data Privacy
+
+The data.csv file contains 20 actual membership payment records collected from the gym register.
+
+Publication permission has been obtained for the anonymized dataset. Member names and contact details are excluded.
+
+The data.example.csv file contains synthetic demonstration records and is provided separately for testing purposes.
 
 ## Conclusion
 
