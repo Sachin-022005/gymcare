@@ -1,0 +1,3 @@
+equipment_id,equipment_name,reported_issue,status
+E001,Leg Extension,Weight adjustment pin jams and weight does not lock properly,Faulty
+E002,Smith Machine,Friction in barbell sliding mechanism,Faulty

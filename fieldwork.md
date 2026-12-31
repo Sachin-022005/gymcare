@@ -119,7 +119,7 @@ The photographic timestamps are based on the fieldworker's reported capture date
 
 ## 9. Data Collection and Privacy
 
-A dataset containing 20 membership records has been prepared for prototype development.
+A dataset containing 20 membership records was collected from the gym membership register.
 
 The dataset contains:
 
@@ -178,3 +178,10 @@ GymCare is a lightweight gym management prototype designed to improve membership
 The field observations and trainer conversation identified opportunities to improve membership renewal tracking and equipment maintenance documentation at R.A. FITNESS.
 
 GymCare aims to address these operational challenges through a simple, accessible and lightweight digital prototype.
+
+## 14. Data Access and Privacy
+
+Membership records were collected from the gym register.
+Permission to publish these records has not been obtained.
+Therefore, the membership dataset is excluded from the
+public repository pending authorization.
