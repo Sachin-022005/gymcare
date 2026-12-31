@@ -539,8 +539,11 @@ class DashboardHandler(BaseHTTPRequestHandler):
             "no-store"
         )
 
-        self.end_headers()
-        self.wfile.write(content)
+        try:
+            self.end_headers()
+            self.wfile.write(content)
+        except (BrokenPipeError, ConnectionResetError):
+            return
 
 
 if __name__ == "__main__":
